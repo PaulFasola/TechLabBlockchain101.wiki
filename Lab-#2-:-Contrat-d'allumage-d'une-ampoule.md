@@ -1,5 +1,3 @@
-
-# Lab #2 : Contrat d'allumage d'une ampoule
 [Cliquez-ici]() pour accéder au projet incomplet   
 [Cliquez-ici]() pour accéder au projet terminé
 
