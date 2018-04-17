@@ -1,5 +1,3 @@
-# Lab #1 : Création de votre premier Token
-
 [Cliquez-ici]() pour accéder au projet incomplet   
 [Cliquez-ici]() pour accéder au projet terminé
 
