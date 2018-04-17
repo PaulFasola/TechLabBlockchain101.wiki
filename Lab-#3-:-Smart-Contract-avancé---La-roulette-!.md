@@ -1,4 +1,3 @@
-# Lab #3 : Smart Contract avancé - La roulette !
 [Cliquez-ici]() pour accéder au projet incomplet   
 [Cliquez-ici]() pour accéder au projet terminé
 
