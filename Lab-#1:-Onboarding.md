@@ -3,7 +3,8 @@ Bon, pour le coup cette ampoule sera virtuelle et n'aura pas de bouton. Mais il 
    
 L'idée derrière ça, c'est de créer un smart contract qui va gérer cette dernière. Grâce à ce dernier, il sera alors possible d'envoyer des commandes et - si on l'a défini initialement - pouvoir manipuler l'état de notre ampoule.
    
+## Lancement des outils et initialisation d'un projet Truffle
+
 ## Fin du lab
-Vous savez à présent comment créer un contrat et manipuler ce dernier.
-En soit, comme vous avez du le remarquer, ce dernier ne diffère pas vraiment du contrat permettant la création d'un token : c'est parce que nous n'utilisons que des actions "de base". Il est maintenant temps d'attaquer la dernière partie qui prend place dans un casino... royal !    
+
 [Cliquez-ici pour accéder au Lab numéro 3](/lab3)
