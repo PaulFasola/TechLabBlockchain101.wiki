@@ -5,11 +5,5 @@ Dans le projet du lab 3, sera à disposition un projet quasi-complet de dApp per
 
 La démo de ce projet est déployé en ligne [à cette adresse]() 
 
-
-
-## Bonus : déploiement sur une blockchain live
-
-## Bonus 2 : décentralisation du projet grâce au protocole InterPlanetary
-Depuis le début, je vous parle de dAPP (application décentralisée, pour rappel). Mais c'était un mensonge : il ne suffit pas de déployer des contrats intelligents représentants la partie "intelligente" de votre projet pour que celui-ci puisse être caractérisé de décentralisé.    
-Votre projet, lui même, doit être déployé dans un espace non-centralisé. Vu que c'est un projet web, il lui faudra un accès HTTP et le support de Node.JS pour la partie serveur.
-InterPlanetary FileSystem est un protocole qui répond tout à fait à notre besoin. Je vous explique pourquoi !
+Vous savez à présent comment créer un contrat et manipuler ce dernier.
+En soit, comme vous avez du le remarquer, ce dernier ne diffère pas vraiment du contrat permettant la création d'un token : c'est parce que nous n'utilisons que des actions "de base". Il est maintenant temps d'attaquer la dernière partie qui prend place dans un casino... royal !    
