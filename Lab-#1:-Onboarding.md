@@ -7,4 +7,4 @@ L'idée derrière ça, c'est de créer un smart contract qui va gérer cette der
 
 ## Fin du lab
 
-[Cliquez-ici pour accéder au Lab numéro 3](/lab3)
+[Cliquez-ici pour accéder au Lab'2](/lab3)
