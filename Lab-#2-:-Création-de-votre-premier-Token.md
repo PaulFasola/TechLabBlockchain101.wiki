@@ -18,8 +18,7 @@
   
 
 ## Étape 4 : Tester c'est (douter?) obligé ! 
-Beaucoup n'aiment pas ça, et pourtant il est incontournable de tester son code.
-De manière classique, c'est important. Alors imaginez ce que c'est quand on manipule des valeurs qui peuvent être financières ? Vous n'aimeriez pas transférer 10 000 de vos tokens au lieu d'un seul à votre destinataire, si?
+Beaucoup n'aiment pas ça, et pourtant il est incontournable de tester son code. Encore plus quand on manipule des valeurs qui peuvent être financières ! Vous n'aimeriez pas transférer 10 000 de vos tokens au lieu d'un seul à votre destinataire, si?
 
   
 
