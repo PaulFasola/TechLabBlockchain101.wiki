@@ -1,9 +1,6 @@
 [Cliquez-ici]() pour accéder au projet incomplet   
 [Cliquez-ici]() pour accéder au projet terminé
-
-
-Créer son token, c'est bien. Allumer une ampoule c'est bien. Un jeu de roulette en pariant ses tokens c'est encore mieux !
-
+ 
 Dans le projet du lab 3, sera à disposition un projet quasi-complet de dApp permettant de jouer à la roulette.
 
 La démo de ce projet est déployé en ligne [à cette adresse]() 
