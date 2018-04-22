@@ -6,7 +6,7 @@
 **Un token n'est pas un coin**
   
 
-## Étape 1 : lancement des outils et initialisation d'un projet Truffle
+## Étape 1 :
   
  
 ## Étape 2 : 
