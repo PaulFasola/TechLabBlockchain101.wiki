@@ -1,6 +1,3 @@
-[Cliquez-ici]() pour accéder au projet incomplet   
-[Cliquez-ici]() pour accéder au projet terminé
-
 Pour notre premier (vrai) smart contract (autre que pour créer des tokens), on va commencer par quelque chose de simple et qu'on fait tous au quotidien : allumer une ampoule !    
 Bon, pour le coup cette ampoule sera virtuelle et n'aura pas de bouton. Mais il faudra pouvoir l'allumer ou l'éteindre.   
    
