@@ -56,9 +56,9 @@ Finalement, vous devriez avoir de lancé :
 
 ## Truffle
 Parce que vous allez utiliser Truffle de nombreuses fois durant les labs, il vous faut connaitre les commandes :
-- truffle console : permet de se connecter à la blockchain de développement (locale). Une fois connecté, vous pouvez déboguer des transactions, compiler/migrer des smart contracts etc.
+- **truffle console :** permet de se connecter à la blockchain de développement (locale). Une fois connecté, vous pouvez déboguer des transactions, compiler/migrer des smart contracts etc.
 **NB:** truffle debug <tx> / truffle compile / truffle migrate permettent de faire la même chose ;
-- truffle test : permet de lancer les tests mocha dans le répertoire test/, lancer les tests contenus dans les contrats
+- **truffle test :** permet de lancer les tests mocha dans le répertoire test/, lancer les tests contenus dans les contrats
 
 ## Fin du lab
 Ce lab d'onboarding vous a permis d'installer et de configurer l'ensemble des outils qui vous permettront de travailler sur les deux prochains labs !
