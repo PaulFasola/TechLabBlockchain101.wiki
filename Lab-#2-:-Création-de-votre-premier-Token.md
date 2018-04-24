@@ -16,13 +16,21 @@ Pour en générer, il suffit d'y migrer un contrat définissant le jeton et son 
   
 
 ## Étape 1 : Se renseigner sur l'ERC-20
-  
+Comme indiqué précédemment, l'ERC-20 est un set de règles définissant un token.
+Pour être compris par les différents services qui ont adopté cette "norme" (MetaMask, les token explorers etc...), il faut impérativement - et au minima - appliquer ces règles.
+
+Brièvement ces règles sont : 
+
+
+
  
 ## Étape 2 : Implémenter le token
-Pour crée le token, on va utiliser solc (le compilateur Solidity) via Truffle qui inclut sa dernière version ainsi que [l'éditeur Remix](https://remix.ethereum.org) (votre IDE fonctionne aussi, mais vous ne profiterez pas par défaut du sol linter et de l’auto-complétion par exemple) .
+Pour créer le token, on va utiliser solc (le compilateur Solidity) via Truffle qui inclut sa dernière version ainsi que [l'éditeur Remix](https://remix.ethereum.org) (votre IDE fonctionne aussi, mais vous ne profiterez pas par défaut du sol linter et de l’auto-complétion par exemple).
+
+Notre objectif est de créer un token ERC-20 de base (sans sécurité/gouvernance aucune) qui permet les transactions en interne et les demandes de transactions de l'extérieur après avoir vérifié que ces dernières sont autorisées par le ou les comptes détenteurs. 
 
 ## Étape 3 : Tester ! 
-Beaucoup n'aiment pas ça, et pourtant il est incontournable de tester son code. Encore plus quand on manipule des valeurs qui peuvent être financières ! Vous n'aimeriez pas transférer 10 000 de vos tokens au lieu d'un seul à votre destinataire, si?   
+Beaucoup n'aiment pas ça, et pourtant il est incontournable de tester son code. Encore plus quand on manipule des valeurs qui peuvent être financières ! Vous n'aimeriez pas voir transférer 10 000 de vos tokens au lieu d'un seul prévu à votre destinataire, si?   
 
 Votre prochaine mission sera d'implémenter le corps des descripteurs de tests dans le fichier (https://github.com/PaulFasola/TechLabBlockchain101/blob/master/2_TokenCreation/Partial/test/token.test.js)[test/token.test.js] (les trois TODO! - N'oubliez pas de modifier les trois variables au début du fichier pour qu'elles correspondent aux paramètres de votre token!)
 
