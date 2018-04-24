@@ -32,9 +32,9 @@ Notre objectif est de créer un token ERC-20 de base (sans sécurité/gouvernanc
 ## Étape 3 : Tester ! 
 Beaucoup n'aiment pas ça, et pourtant il est incontournable de tester son code. Encore plus quand on manipule des valeurs qui peuvent être financières ! Vous n'aimeriez pas voir transférer 10 000 de vos tokens au lieu d'un seul prévu à votre destinataire, si?   
 
-Votre prochaine mission sera d'implémenter le corps des descripteurs de tests dans le fichier (https://github.com/PaulFasola/TechLabBlockchain101/blob/master/2_TokenCreation/Partial/test/token.test.js)[test/token.test.js] (les trois TODO! - N'oubliez pas de modifier les trois variables au début du fichier pour qu'elles correspondent aux paramètres de votre token!)
+Votre prochaine mission sera d'implémenter le corps des descripteurs de tests dans le fichier [test/token.test.js](https://github.com/PaulFasola/TechLabBlockchain101/blob/master/2_TokenCreation/Partial/test/token.test.js) (les trois TODO! - N'oubliez pas de modifier les trois variables au début du fichier pour qu'elles correspondent aux paramètres de votre token!)
 
-## Étape 4 : Déploiement sur la Blockchain ETH locale
+## Étape 4 : Déploiement sur la Blockchain locale
 
 Si votre contrat compile et que les tests passent, ça devrait être une formalité :grin:   
 Il suffit d'exécuter la commande truffle permettant la migration à partir de la racine du projet.
