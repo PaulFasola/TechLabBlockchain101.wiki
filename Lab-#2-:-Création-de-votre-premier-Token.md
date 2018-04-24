@@ -19,22 +19,22 @@ Pour en générer, il suffit d'y migrer un contrat définissant le jeton et son 
   
  
 ## Étape 2 : Implémenter le token
- 
+Pour crée le token, on va utiliser solc (le compilateur Solidity) via Truffle qui inclut sa dernière version ainsi que ()[l'éditeur Remix] (votre IDE fonctionne aussi, mais vous ne profiterez pas par défaut du sol linter et de l'autocomplétion par exemple) 
 
 ## Étape 3 : Tester ! 
-Beaucoup n'aiment pas ça, et pourtant il est incontournable de tester son code. Encore plus quand on manipule des valeurs qui peuvent être financières ! Vous n'aimeriez pas transférer 10 000 de vos tokens au lieu d'un seul à votre destinataire, si?
-
-  
+Beaucoup n'aiment pas ça, et pourtant il est incontournable de tester son code. Encore plus quand on manipule des valeurs qui peuvent être financières ! Vous n'aimeriez pas transférer 10 000 de vos tokens au lieu d'un seul à votre destinataire, si?   
 
 ## Étape 4 : Déploiement sur la Blockchain ETH locale
 
-Si votre contrat compile et que les tests passent, ça devrait être une formalité :grin: 
+Si votre contrat compile et que les tests passent, ça devrait être une formalité :grin:   
 Il suffit d'exécuter la commande truffle permettant la migration à partir de la racine du projet.
 Je vous laisse chercher ladite commande ;)
    
 Vous pourrez par la suite observer sur Ganache les différentes transactions / blocs 
 Une fois déployé, vous pourrez commencer à l'utiliser pour faire des "virements" !
-  
+
+Il était tout a fait possible de créer, tester et déployer votre token via Remix mais compiler et déployer en local vous fera vous habituer à Truffle ;)
+
 ## Étape 5 (bonus) : Manipuler son porte feuille à tokens
 Parce que je pense a vous et pour vous éviter une saisie de commande du coté de truffle develop, j'ai exploité la commande "truffle exec" permettant d'exécuter des scripts complets pour vous proposer une interface console (CLI) exposant trois commandes :
 - **Check Balance** (affiche la balance de chacun des comptes)
