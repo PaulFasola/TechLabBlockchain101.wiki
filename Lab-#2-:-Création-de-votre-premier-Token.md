@@ -37,11 +37,10 @@ Beaucoup n'aiment pas ça, et pourtant il est incontournable de tester son code.
 J'ai pensé à vous.   
 Pour vous éviter une saisie de commande du coté de truffle develop, j'ai exploité la commande "truffle exec" permettant d'exécuter des scripts complets pour vous proposer une interface console (CLI) exposant trois commandes :
 - Check Balance (affiche la balance de chacun des comptes)
-- Transfer from the owner accout to the next one (transfert le montant désiré du compte détenteur - à l'initial - de tous les tokens (0) vers le compte suivant (1)
+- Transfer from the owner accout to the next one (transfert le montant désiré du compte détenteur - à l'initial - de tous les tokens (0) vers le compte suivant (1))
 - Transfer from an account to another : pareil qu'au dessus, mais vous avez le choix du compte qui sera débité.
 
 Si votre contrat est valide, cet outil devrait fonctionner sans soucis ;)
-
 
 
 ## Fin du lab
@@ -49,4 +48,4 @@ Ceci conclut ce second lab.
 Vous avez crée votre premier token !
 
 Maintenant que vous savez générer et manipuler des tokens, il est temps de passer à l'étape suppérieure ;)
-[diretion le Lab numéro 3](/lab2) 
+[diretion le Lab numéro 3](/PaulFasola/TechLabBlockchain101/wiki/Lab-%233-:-la-Crypto-Roulette) 
