@@ -19,10 +19,12 @@ Pour en générer, il suffit d'y migrer un contrat définissant le jeton et son 
   
  
 ## Étape 2 : Implémenter le token
-Pour crée le token, on va utiliser solc (le compilateur Solidity) via Truffle qui inclut sa dernière version ainsi que ()[l'éditeur Remix](https://remix.ethereum.org) (votre IDE fonctionne aussi, mais vous ne profiterez pas par défaut du sol linter et de l'autocomplétion par exemple) 
+Pour crée le token, on va utiliser solc (le compilateur Solidity) via Truffle qui inclut sa dernière version ainsi que [l'éditeur Remix](https://remix.ethereum.org) (votre IDE fonctionne aussi, mais vous ne profiterez pas par défaut du sol linter et de l’auto-complétion par exemple) .
 
 ## Étape 3 : Tester ! 
 Beaucoup n'aiment pas ça, et pourtant il est incontournable de tester son code. Encore plus quand on manipule des valeurs qui peuvent être financières ! Vous n'aimeriez pas transférer 10 000 de vos tokens au lieu d'un seul à votre destinataire, si?   
+
+Votre prochaine mission sera d'implémenter le corps des descripteurs de tests dans le fichier (https://github.com/PaulFasola/TechLabBlockchain101/blob/master/2_TokenCreation/Partial/test/token.test.js)[test/token.test.js] (les trois TODO! - N'oubliez pas de modifier les trois variables au début du fichier pour qu'elles correspondent aux paramètres de votre token!)
 
 ## Étape 4 : Déploiement sur la Blockchain ETH locale
 
