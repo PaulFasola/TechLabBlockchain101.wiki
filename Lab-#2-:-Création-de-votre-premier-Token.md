@@ -43,11 +43,11 @@ Parce que je pense a vous et pour vous éviter une saisie de commande du coté d
 
 Si votre contrat est valide, cet outil devrait fonctionner sans soucis ;)
 
-N'hésitez pas à consulter le code qu'il y a derrière ([dans ce répertoire](PaulFasola/TechLabBlockchain101/tree/master/2_TokenCreation/Complete/helpers)) car c'est le genre de fonctions/d'instructions que l'on va utiliser dans le lab suivant !
+N'hésitez pas à consulter le code qu'il y a derrière ([dans ce répertoire](https://github.com/PaulFasola/TechLabBlockchain101/tree/master/2_TokenCreation/Complete/helpers)) car c'est le genre de fonctions/d'instructions que l'on va utiliser dans le lab suivant !
 
 ## Fin du lab
 Ceci conclut ce second lab.
-Vous avez crée votre premier token !
+Vous avez crée votre premier token, félicitations ! Bon, je vous l'accorde, dans le contexte d'une utilisation local de celui-ci, l'utilité est moindre. Une fois consolidé et mis au service d'un projet, vous pourriez le déployer et en distribuer à ceux qui croient en votre idée et par conséquent financer celle-ci... mais ce n'est qu'un exemple.
 
 Maintenant que vous savez générer et manipuler des tokens, il est temps de passer à l'étape supérieure ;)
 [direction le Lab numéro 3](/PaulFasola/TechLabBlockchain101/wiki/Lab-%233-:-la-Crypto-Roulette) 
