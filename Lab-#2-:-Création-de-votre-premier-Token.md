@@ -47,5 +47,5 @@ Si votre contrat est valide, cet outil devrait fonctionner sans soucis ;)
 Ceci conclut ce second lab.
 Vous avez crée votre premier token !
 
-Maintenant que vous savez générer et manipuler des tokens, il est temps de passer à l'étape suppérieure ;)
-[diretion le Lab numéro 3](/PaulFasola/TechLabBlockchain101/wiki/Lab-%233-:-la-Crypto-Roulette) 
+Maintenant que vous savez générer et manipuler des tokens, il est temps de passer à l'étape supérieure ;)
+[direction le Lab numéro 3](/PaulFasola/TechLabBlockchain101/wiki/Lab-%233-:-la-Crypto-Roulette) 
