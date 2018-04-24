@@ -1,13 +1,11 @@
-[Cliquez-ici]() pour accéder au projet incomplet   
-[Cliquez-ici]() pour accéder au projet terminé
+[Cliquez-ici](PaulFasola/TechLabBlockchain101/tree/master/2_TokenCreation) pour accéder au projet
 
 ### **Rappels sur la notion de "Token"**
 
 **Un token n'est pas un coin**
-Si jamais vous ne m'avez pas entendu insister la dessus pendant la partie théorique, c'est le moment de bien lire !   
+Si jamais vous ne m'avez pas entendu insister-la dessus lors de la partie théorique, c'est le moment de bien lire !   
    
-
-Un coin est un moyen de paiement
+Un coin est globalement un moyen de paiement.
 La plupart des coins sont basés sur des blockchains elles même basées directement de celle du Bitcoin (par fork)
 
 Un token n'est pas forcément un moyen de paiement, celui-ci peut avoir un champ d'utilisation beaucoup plus vaste.
@@ -17,31 +15,35 @@ Les tokens sont distribués grâce a des événements comme des ICOs ([Initial C
 Pour en générer, il suffit d'y migrer un contrat définissant le jeton et son interface. Par soucis de normalisation, certaines ERC/EIP (pour Ethereum Request for Comments / Ethereum Improvement Proposal) sont adoptées massivemnt (comme l'ERC21). C'est cette ERC/EIP qu'on utilisera ;)
   
 
-## Étape 1 :
+## Étape 1 : Se renseigner sur l'ERC-20
   
  
-## Étape 2 : 
+## Étape 2 : Implémenter le token
  
 
-## Étape 3 : Tester c'est (douter?) obligé ! 
+## Étape 3 : Tester ! 
 Beaucoup n'aiment pas ça, et pourtant il est incontournable de tester son code. Encore plus quand on manipule des valeurs qui peuvent être financières ! Vous n'aimeriez pas transférer 10 000 de vos tokens au lieu d'un seul à votre destinataire, si?
 
   
 
 ## Étape 4 : Déploiement sur la Blockchain ETH locale
 
+Si votre contrat compile et que les tests passent, ça devrait être une formalité :grin: 
+Il suffit d'exécuter la commande truffle permettant la migration à partir de la racine du projet.
+Je vous laisse chercher ladite commande ;)
+   
+Vous pourrez par la suite observer sur Ganache les différentes transactions / blocs 
+Une fois déployé, vous pourrez commencer à l'utiliser pour faire des "virements" !
   
-  
-
 ## Étape 5 (bonus) : Manipuler son porte feuille à tokens
-J'ai pensé à vous.   
-Pour vous éviter une saisie de commande du coté de truffle develop, j'ai exploité la commande "truffle exec" permettant d'exécuter des scripts complets pour vous proposer une interface console (CLI) exposant trois commandes :
-- Check Balance (affiche la balance de chacun des comptes)
-- Transfer from the owner accout to the next one (transfert le montant désiré du compte détenteur - à l'initial - de tous les tokens (0) vers le compte suivant (1))
-- Transfer from an account to another : pareil qu'au dessus, mais vous avez le choix du compte qui sera débité.
+Parce que je pense a vous et pour vous éviter une saisie de commande du coté de truffle develop, j'ai exploité la commande "truffle exec" permettant d'exécuter des scripts complets pour vous proposer une interface console (CLI) exposant trois commandes :
+- **Check Balance** (affiche la balance de chacun des comptes)
+- **Transfer from the owner accout to the next one** (transfert le montant désiré du compte détenteur - à l'initial - de tous les tokens (0) vers le compte suivant (1))
+- **Transfer from an account to another :** pareil qu'au dessus, mais vous avez le choix du compte qui sera débité.
 
 Si votre contrat est valide, cet outil devrait fonctionner sans soucis ;)
 
+N'hésitez pas à consulter le code qu'il y a derrière ([dans ce répertoire](PaulFasola/TechLabBlockchain101/tree/master/2_TokenCreation/Complete/helpers)) car c'est le genre de fonctions/d'instructions que l'on va utiliser dans le lab suivant !
 
 ## Fin du lab
 Ceci conclut ce second lab.
