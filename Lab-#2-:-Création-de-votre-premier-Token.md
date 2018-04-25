@@ -1,4 +1,4 @@
-[Cliquez-ici](PaulFasola/TechLabBlockchain101/tree/master/2_TokenCreation) pour accéder au projet
+[Cliquez-ici](https://github.com/PaulFasola/TechLabBlockchain101/tree/master/2_TokenCreation) pour accéder au projet
 
 ### **Rappels sur la notion de "Token"**
 
