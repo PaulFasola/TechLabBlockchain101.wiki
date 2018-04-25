@@ -5,6 +5,38 @@ Dans le projet du lab 3, sera à disposition un projet quasi-complet de dApp per
 La démo de ce projet est déployé en ligne [à cette adresse](http://crypto-roulette.ddns.net)
 La dApp est connectée à sa propre blockchain locale, demandez un compte pour tester ;)
 
+## Etape 1 : Implémentation du contrat
+
+
+## Etape 2 : Interfaçage avec le front
+Cette fois-ci, on ne va plus se contenter de requêter notre contrat avec une application console : on va mettre les mains dans le javascript ;)    
+C'est en effet grâce à une librairie javascript injecté par l'extension MetaMask qu'on va pouvoir communiquer via le protocole RPC à notre blockchain.   
+Pour tout ce qui est gestion de contrat (appel des fonctions / écoute sur les events), on utilisera une libraire de truffle, qui n'est plus à présenter :p   
+   
+Ici encore, une bonne partie du code est déjà écrit. Il va manquer quelques petites lignes de code dans le fichier [app.js](https://github.com/PaulFasola/TechLabBlockchain101/tree/master/3_SmartContract/Partial/app/js/app.js)   
+
+   
+Notamment :   
+- La ligne piour
+- L'instanciation de Truffle pour pouvoir dialoguer avec le contrat
+-
+-
+
+
+## Etape 3 : Tests !
+On y échappe pas :laughing: et j'insiste sur le fait que c'est incontournable.    
+Comme pour le lab précédent, vous deverez implémenter le corps de trois tests en javascript !    
+   
+A savoir que pour un projet qui sortirait du PoC classique, ces tests sont loin d'être suffisants.
+
+## Etape 4 : Enjoy !
+Maintenant que votre application est opérationnelle, vous pouvez consommer le contrat et parier a volonté ;)   
+Enfin ... tant qu'il vous reste des coins ;)
+
+
 ## Fin du lab
-Vous savez à présent comment créer un contrat et manipuler ce dernier.
-En soit, comme vous avez du le remarquer, ce dernier ne diffère pas vraiment du contrat permettant la création d'un token : c'est parce que nous n'utilisons que des actions "de base". Il est maintenant temps d'attaquer la dernière partie qui prend place dans un casino... royal !    
+Vous avez atteint le but ultime de ce TechLab : Créer et déployer un contrat basique de gestion de paris et interagir avec ce dernier au travers d'une web app' !   
+Mais votre app' n'est pas encore qualifiable de dApp (décentralized application). Pour cela, il faut qu'elle soit hébergée physiquement dans un espace décentralisé.   
+En bonus donc, le Lab 4 vous donnera quelques pistes pour transformer votre app en dApp ! -> [cliquez-ici](https://github.com/PaulFasola/TechLabBlockchain101/wiki/Lab-%234-:-(Bonus)-Amélioration-de-la-Crypto-Roulette) 
+  
+**Attention :** ce qu'on a produit n'est absolument pas prodable ! Il faudrait sécuriser l'ensemble pour que cela le soit.
