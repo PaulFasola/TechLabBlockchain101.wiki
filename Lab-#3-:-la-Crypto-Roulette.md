@@ -1,4 +1,4 @@
-[Cliquez-ici](https://github.com/PaulFasola/TechLabBlockchain101/tree/master/3_CryptoRoulette) pour accéder au projet 
+[Cliquez-ici](https://github.com/PaulFasola/TechLabBlockchain101/tree/master/3_SmartContract) pour accéder au projet 
  
 Dans le projet du lab 3, sera à disposition un projet quasi-complet de dApp permettant de jouer à la roulette.
 
