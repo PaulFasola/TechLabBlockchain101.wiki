@@ -65,4 +65,4 @@ Ce lab d'onboarding vous a permis d'installer et de configurer l'ensemble des ou
 
 Et si on passait aux choses sérieuses ? :fire:
 
-[Cliquez-ici pour accéder au Lab'2](/lab3)
+[Cliquez-ici pour accéder au Lab'2](https://github.com/PaulFasola/TechLabBlockchain101/wiki/Lab-%232-:-Création-de-votre-premier-Token)
