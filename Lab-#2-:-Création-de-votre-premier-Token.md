@@ -19,10 +19,7 @@ Pour en générer, il suffit d'y migrer un contrat définissant le jeton et son 
 Comme indiqué précédemment, l'ERC-20 est un set de règles définissant un token.
 Pour être compris par les différents services qui ont adopté cette "norme" (MetaMask, les token explorers etc...), il faut impérativement - et au minima - appliquer ces règles.
 
-Brièvement ces règles sont : 
-
-
-
+Ces règles sont définies dans [https://theethereum.wiki/w/index.php/ERC20_Token_Standard](le Wiki de The Ethereum)
  
 ## Étape 2 : Implémenter le token
 Pour créer le token, on va utiliser solc (le compilateur Solidity) via Truffle qui inclut sa dernière version ainsi que [l'éditeur Remix](https://remix.ethereum.org) (votre IDE fonctionne aussi, mais vous ne profiterez pas par défaut du sol linter et de l’auto-complétion par exemple).
