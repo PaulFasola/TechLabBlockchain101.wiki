@@ -1,3 +1,5 @@
+**Note : Ce wiki concerne uniquement la partie pratique du meetup portant sur les smart contracts.**
+
    Ce repo' fait référence au(x) meetup suivant(s):
 
 - "Blockchain 101 - Bienvenue dans le web 3.0" @ SOAT (25/04/2018)
